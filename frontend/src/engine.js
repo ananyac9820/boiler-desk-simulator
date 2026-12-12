@@ -6,7 +6,7 @@ export const PYODIDE_VERSION = '314.0.8';
 const PYODIDE_URL = `https://cdn.jsdelivr.net/pyodide/v${PYODIDE_VERSION}/full/`;
 
 // Bundle the Python sources at build time.
-const sources = import.meta.glob('../../backend/app/*.py', { query: '?raw', import: 'default', eager: true });
+const sources = import.meta.glob(['../../backend/app/*.py', '!../../backend/app/main.py'], { query: '?raw', import: 'default', eager: true });
 
 const GLUE = `
 import json

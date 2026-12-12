@@ -56,7 +56,16 @@ API docs are then at `http://127.0.0.1:8000/docs`.
 
 ## Deploy
 
-The repository root contains `vercel.json`. Import the GitHub repository in Vercel (no settings to change) or run `npx vercel --prod` from the repository root.
+Live site: **https://boiler-desk-simulator.vercel.app**
+
+The site is fully static. To publish a new version (needs a Vercel login on this computer):
+
+```bash
+cd boiler_simulator/frontend
+npm run deploy
+```
+
+This builds the app and uploads `frontend/dist` to the `boiler-desk-simulator` Vercel project. (Deploying the repository root is not used, because Vercel would try to deploy the optional FastAPI server in `backend/` as a Python function.)
 
 ## API additions
 

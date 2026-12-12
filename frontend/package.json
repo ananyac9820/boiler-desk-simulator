@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview --host 0.0.0.0",
+    "deploy": "vite build && cd dist && npx -y vercel@latest deploy --prod --yes --project boiler-desk-simulator"
   },
   "dependencies": {
     "lucide-react": "^1.91.0",
