@@ -1,0 +1,11 @@
+{
+  "name": "660 MW Boiler Desk Simulator",
+  "short_name": "Boiler Desk",
+  "description": "Training simulator for a 660 MW supercritical boiler desk operator. Illustrative model only.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#08111b",
+  "theme_color": "#0c1723",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
