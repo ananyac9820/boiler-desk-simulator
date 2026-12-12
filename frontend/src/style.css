@@ -44,3 +44,36 @@ details summary{cursor:pointer;color:#8fa1b2;font-size:12px;margin:14px 0 8px}
 @media (pointer:coarse){button,.equipbuttons button,.scenarioRow button{min-height:40px}.control input[type=range]{height:28px}input[type=range]::-webkit-slider-thumb{transform:scale(1.4)}nav button{padding:12px}}
 @media(max-width:1200px) and (min-width:701px){aside{width:200px}main{padding:22px 20px}}
 @media(max-width:900px){.app{display:block}aside{width:100%;padding:10px 12px;position:sticky;top:0;z-index:5}nav{display:flex;overflow-x:auto}nav button{white-space:nowrap}.brand{padding-bottom:10px}.plant,.sidebottom{display:none}.grid2.even{grid-template-columns:1fr}header{flex-wrap:wrap;gap:10px}}
+
+/* v0.5.2 phone layout (any mobile width) */
+.metric strong{display:block;overflow-wrap:anywhere}
+.panelhead{flex-wrap:wrap;gap:8px}
+@media(max-width:900px){
+  nav{scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+  nav button.active{box-shadow:inset 0 -2px 0 #63c6d6}
+}
+@media(max-width:600px){
+  aside{padding:8px 10px 6px}
+  .brand{padding:0 4px 6px;gap:9px}.brandicon{width:30px;height:30px;border-radius:8px}.brandicon svg{width:18px;height:18px}.brand small{display:none}
+  nav button{padding:9px 11px;font-size:12px}
+  main{padding:14px 10px}
+  header{margin-bottom:14px}.headright{width:100%;gap:8px}.headright .reset{flex:1;justify-content:center}.speed{flex:1}.speed button{flex:1}
+  .eyebrow{font-size:9px}
+  .panel{padding:13px}
+  .metrics,.smallmetrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .metric{padding:10px}.metric strong{font-size:17px;white-space:normal}
+  .process{flex-direction:column;min-height:0;gap:6px}.equipment{width:100%;flex-direction:row;flex-wrap:wrap;justify-content:center;gap:6px 10px;padding:12px}.flowline{transform:none}
+  .millgrid{grid-template-columns:1fr}
+  .fanGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.fanCard>strong{font-size:18px}
+  .scenarioRow{flex-wrap:wrap;gap:8px}.scenarioRow div{flex:1 1 100%}.scenarioRow button{margin-left:auto}
+  .filters{flex-wrap:wrap}
+  .alarmstrip span{margin-left:0;width:100%}
+  .score strong{font-size:42px}.score{flex-wrap:wrap}
+  td{padding:5px 6px}
+  .equipbuttons button{flex:1 1 auto}
+  footer{font-size:8px;line-height:1.6}
+}
+@media(max-width:380px){.fanGrid{grid-template-columns:1fr}.metric strong{font-size:15px}}
+/* Phones in landscape: keep the top bar short */
+@media(max-height:500px) and (orientation:landscape){aside{position:static}}
+@media(max-width:600px){.speed{min-width:0}.speed button{padding:8px 4px;min-width:0}.headright .reset{padding:8px 6px;min-width:0}}

@@ -70,6 +70,8 @@ function App() {
     return () => clearInterval(id);
   }, [!!s, running, speed]);
 
+  useEffect(() => { document.querySelector('nav button.active')?.scrollIntoView({ block: 'nearest', inline: 'center' }); }, [tab, !!s]);
+
   const command = (method, ...args) => {
     try { setError(''); const d = engine.current.call(method, ...args); if (d?.state) setS(d.state); return d; }
     catch (err) { setError(err.message); return null; }
